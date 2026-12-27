@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="GAVSVoiceCommandSet" load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://addons/gavs/resources/voice_command_set.gd" id="1_set"]
+[ext_resource type="Script" path="res://addons/gavs/resources/voice_command.gd" id="2_cmd"]
+
+[sub_resource type="Resource" id="cmd_1"]
+script = ExtResource("2_cmd")
+action = &"voice_fireball"
+text = "feuerball"
+
+[sub_resource type="Resource" id="cmd_2"]
+script = ExtResource("2_cmd")
+action = &"voice_fireball"
+text = "fireball"
+
+[sub_resource type="Resource" id="cmd_3"]
+script = ExtResource("2_cmd")
+action = &"voice_freeze"
+text = "einfrieren"
+
+[sub_resource type="Resource" id="cmd_4"]
+script = ExtResource("2_cmd")
+action = &"voice_freeze"
+text = "freeze"
+
+[sub_resource type="Resource" id="cmd_5"]
+script = ExtResource("2_cmd")
+action = &"voice_doom"
+text = "doom"
+
+[resource]
+script = ExtResource("1_set")
+commands = Array[ExtResource("2_cmd")]([SubResource("cmd_1"), SubResource("cmd_2"), SubResource("cmd_3"), SubResource("cmd_4"), SubResource("cmd_5")])

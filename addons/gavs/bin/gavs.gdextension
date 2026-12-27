@@ -1,0 +1,19 @@
+[configuration]
+
+entry_symbol = "gavs_library_init"
+compatibility_minimum = "4.5"
+reloadable = false
+
+[libraries]
+
+windows.debug.x86_64 = "res://addons/gavs/bin/windows/libgavs.windows.template_debug.x86_64.dll"
+windows.release.x86_64 = "res://addons/gavs/bin/windows/libgavs.windows.template_release.x86_64.dll"
+
+[dependencies]
+
+windows.x86_64 = {
+"res://addons/gavs/bin/windows/libvosk.dll": "",
+"res://addons/gavs/bin/windows/libgcc_s_seh-1.dll": "",
+"res://addons/gavs/bin/windows/libstdc++-6.dll": "",
+"res://addons/gavs/bin/windows/libwinpthread-1.dll": ""
+}

@@ -1,0 +1,34 @@
+# Whitelist: only plugin-relevant files go into git.
+# Everything in the root is ignored unless re-included below.
+/*
+
+!/.gitignore
+!/.gitattributes
+!/.editorconfig
+!/README.md
+!/LICENSE
+
+# GDExtension source and build script (C++ wrapper around Vosk)
+!/src/
+!/SConstruct
+
+# Only the GAVS plugin from addons/ (other addons like godot_ai stay local)
+!/addons/
+/addons/*
+!/addons/gavs/
+
+# Built binaries and speech models are large: not in git for now
+# (see FRAGEN.md). The .gdextension file itself is kept.
+/addons/gavs/bin/*/
+/addons/gavs/models/*
+!/addons/gavs/models/.gdignore
+
+# Safety net: Godot cache, build output, model files
+.godot/
+*.o
+*.obj
+*.a
+*.lib
+*.bin
+*.gguf
+*.onnx
